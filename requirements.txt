@@ -1,0 +1,2 @@
+resiliparse>=0.14
+lxml>=5
